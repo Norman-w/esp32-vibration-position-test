@@ -1,0 +1,142 @@
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule
+  components/bootloader/subproject/components/micro-ecc/micro-ecc is out of
+  date.  Run 'git submodule update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/bt/controller/lib_esp32 is out of date.  Run 'git
+  submodule update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/cmock/CMock is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/esp_phy/lib is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/esp_wifi/lib is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/ieee802154/lib is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/json/cJSON is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/mqtt/esp-mqtt is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/openthread/lib is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/protobuf-c/protobuf-c is out of date.  Run 'git
+  submodule update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/spiffs/spiffs is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/unity/unity is out of date.  Run 'git submodule
+  update --init --recursive' to fix.
+Call Stack (most recent call first):
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:77 (git_submodule_check)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/build.cmake:219 (__build_get_idf_git_revision)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/idf.cmake:53 (__build_init)
+  /Volumes/NormanData/sdk/esp-idf-v5.0.1/tools/cmake/project.cmake:12 (include)
+  CMakeLists.txt:3 (include)
+
+
+CMake Deprecation Warning at /Volumes/NormanData/sdk/esp-idf-v5.0.1/components/mbedtls/mbedtls/CMakeLists.txt:21 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+

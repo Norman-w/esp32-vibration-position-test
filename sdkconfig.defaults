@@ -1,0 +1,20 @@
+# ESP32 Vibration Position Test Configuration
+
+# ESP32 Target
+CONFIG_IDF_TARGET="esp32c3"
+
+# GPIO Configuration
+# Left vibration sensor
+CONFIG_LEFT_SENSOR_PIN=3
+# Right vibration sensor
+CONFIG_RIGHT_SENSOR_PIN=5
+
+# FreeRTOS Configuration
+CONFIG_FREERTOS_HZ=1000
+
+# ESP System Configuration
+CONFIG_ESP_SYSTEM_PANIC_PRINT_HALT=y
+
+# Log Configuration
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LOG_MAXIMUM_LEVEL=5

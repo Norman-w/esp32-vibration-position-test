@@ -1,0 +1,25 @@
+{
+    "project_name":       "bootloader",
+    "project_path":       "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader/subproject",
+    "build_dir":          "/Users/norman/CLionProjects/esp32-vibration-position-test/build/bootloader",
+    "config_file":        "/Users/norman/CLionProjects/esp32-vibration-position-test/sdkconfig",
+    "config_defaults":    "",
+    "bootloader_elf":     "",
+    "app_elf":            "bootloader.elf",
+    "app_bin":            "bootloader.bin",
+    "git_revision":       "v5.0.1-dirty",
+    "target":             "esp32c3",
+    "rev":                "",
+    "min_rev":            "3",
+    "max_rev":            "99",
+    "phy_data_partition": "",
+    "monitor_baud" :      "115200",
+    "monitor_toolprefix": "riscv32-esp-elf-",
+    "config_environment" : {
+        "COMPONENT_KCONFIGS" : "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/efuse/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_common/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_hw_support/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_system/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/freertos/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/hal/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/log/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/newlib/Kconfig;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/spi_flash/Kconfig",
+        "COMPONENT_KCONFIGS_PROJBUILD" : "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader/Kconfig.projbuild;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_app_format/Kconfig.projbuild;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_rom/Kconfig.projbuild;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esptool_py/Kconfig.projbuild;/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/partition_table/Kconfig.projbuild"
+    },
+    "build_components" : [ "bootloader", "bootloader_support", "efuse", "esp_app_format", "esp_common", "esp_hw_support", "esp_rom", "esp_system", "esptool_py", "freertos", "hal", "log", "main", "micro-ecc", "newlib", "partition_table", "riscv", "soc", "spi_flash", "" ],
+    "build_component_paths" : [ "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader_support", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/efuse", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_app_format", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_common", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_hw_support", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_rom", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esp_system", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/esptool_py", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/freertos", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/hal", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/log", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader/subproject/main", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/bootloader/subproject/components/micro-ecc", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/newlib", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/partition_table", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/riscv", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/soc", "/Volumes/NormanData/sdk/esp-idf-v5.0.1/components/spi_flash", "" ],
+    "debug_prefix_map_gdbinit": ""
+}
