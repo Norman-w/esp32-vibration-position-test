@@ -9440,7 +9440,7 @@ END GROUP
  *(.rodata_custom_desc .rodata_custom_desc.*)
                 0x000000003c020120                . = ALIGN (ALIGNOF (.flash.rodata))
 
-.flash.rodata   0x000000003c020120     0x7de0
+.flash.rodata   0x000000003c020120     0x7da0
                 0x000000003c020120                _flash_rodata_start = ABSOLUTE (.)
  *(EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .rodata EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .rodata.* EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .sdata2 EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .sdata2.* EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .srodata EXCLUDE_FILE(*libspi_flash.a:spi_flash_chip_winbond.* *libspi_flash.a:spi_flash_chip_th.* *libspi_flash.a:spi_flash_chip_mxic.* *libspi_flash.a:spi_flash_chip_issi.* *libspi_flash.a:spi_flash_chip_generic.* *libspi_flash.a:spi_flash_chip_gd.* *libspi_flash.a:spi_flash_chip_boya.* *libspi_flash.a:memspi_host_driver.* *libspi_flash.a:flash_brownout_hook.* *libsoc.a:lldesc.* *libnewlib.a:stdatomic.* *libnewlib.a:heap.* *libnewlib.a:assert.* *libnewlib.a:abort.* *libhal.a:wdt_hal_iram.* *libhal.a:systimer_hal.* *libhal.a:spi_slave_hal_iram.* *libhal.a:spi_hal_iram.* *libhal.a:spi_flash_hal_iram.* *libhal.a:spi_flash_hal_gpspi.* *libhal.a:spi_flash_encrypt_hal_iram.* *libhal.a:mmu_hal.* *libhal.a:ledc_hal_iram.* *libhal.a:i2c_hal_iram.* *libhal.a:cache_hal.* *libgcc.a:save-restore.* *libgcc.a:_divsf3.* *libesp_system.a:ubsan.* *libesp_system.a:esp_err.* *libesp_rom.a:esp_rom_systimer.* *libesp_rom.a:esp_rom_spiflash.* *libesp_rom.a:esp_rom_regi2c.* *libesp_hw_support.a:systimer.* *libesp_hw_support.a:rtc_clk.* *libesp_hw_support.a:esp_memory_utils.* *libapp_trace.a:port_uart.* *libapp_trace.a:app_trace_util.* *libapp_trace.a:app_trace.* *libphy.a *libgcov.a) .srodata.*)
  .rodata.str1.4
@@ -9990,705 +9990,705 @@ END GROUP
  .srodata.s_ctx
                 0x000000003c024c38        0x8 esp-idf/vfs/libvfs.a(vfs_uart.c.obj)
  .rodata.gpio_init.str1.4
-                0x000000003c024c40       0x56 esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
- *fill*         0x000000003c024c96        0x2 
+                0x000000003c024c40       0x4d esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
+ *fill*         0x000000003c024c8d        0x3 
  .rodata.main_task.str1.4
-                0x000000003c024c98      0x257 esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
- *fill*         0x000000003c024eef        0x1 
+                0x000000003c024c90      0x223 esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
+ *fill*         0x000000003c024eb3        0x1 
  .rodata.app_main.str1.4
-                0x000000003c024ef0        0xa esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
- *fill*         0x000000003c024efa        0x6 
- .rodata        0x000000003c024f00       0x18 esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
+                0x000000003c024eb4        0xa esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
+ *fill*         0x000000003c024ebe        0x2 
+ .rodata        0x000000003c024ec0       0x18 esp-idf/main/libmain.a(esp32-vibration-position-test.c.obj)
  .rodata.intr_handler_set.str1.4
-                0x000000003c024f18       0x73 esp-idf/riscv/libriscv.a(interrupt.c.obj)
- *fill*         0x000000003c024f8b        0x1 
+                0x000000003c024ed8       0x73 esp-idf/riscv/libriscv.a(interrupt.c.obj)
+ *fill*         0x000000003c024f4b        0x1 
  .rodata.__func__.1
-                0x000000003c024f8c       0x18 esp-idf/riscv/libriscv.a(interrupt.c.obj)
+                0x000000003c024f4c       0x18 esp-idf/riscv/libriscv.a(interrupt.c.obj)
  .srodata.BLK_VERSION_MAJOR
-                0x000000003c024fa4        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f64        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.DIG_DBIAS_HVT
-                0x000000003c024fa8        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f68        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.K_DIG_LDO
-                0x000000003c024fac        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f6c        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.K_RTC_LDO
-                0x000000003c024fb0        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f70        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.OCODE
-                0x000000003c024fb4        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f74        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.V_DIG_DBIAS20
-                0x000000003c024fb8        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f78        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .srodata.V_RTC_DBIAS20
-                0x000000003c024fbc        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
+                0x000000003c024f7c        0x4 esp-idf/efuse/libefuse.a(esp_efuse_table.c.obj)
  .rodata.set_cnt_in_reg.str1.4
-                0x000000003c024fc0       0x63 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
- *fill*         0x000000003c025023        0x1 
+                0x000000003c024f80       0x63 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+ *fill*         0x000000003c024fe3        0x1 
  .rodata.write_reg.str1.4
-                0x000000003c025024       0x84 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+                0x000000003c024fe4       0x84 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
  .rodata.esp_efuse_utility_process.str1.4
-                0x000000003c0250a8       0x69 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
- *fill*         0x000000003c025111        0x3 
+                0x000000003c025068       0x69 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+ *fill*         0x000000003c0250d1        0x3 
  .rodata.__func__.1
-                0x000000003c025114       0x1b esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
- *fill*         0x000000003c02512f        0x1 
+                0x000000003c0250d4       0x1b esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+ *fill*         0x000000003c0250ef        0x1 
  .rodata.__func__.4
-                0x000000003c025130       0x1a esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
- *fill*         0x000000003c02514a        0x2 
+                0x000000003c0250f0       0x1a esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+ *fill*         0x000000003c02510a        0x2 
  .rodata.esp_efuse_utility_check_errors.str1.4
-                0x000000003c02514c       0x7a esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+                0x000000003c02510c       0x7a esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
                                          0x82 (size before relaxing)
- *fill*         0x000000003c0251c6        0x2 
+ *fill*         0x000000003c025186        0x2 
  .rodata.range_read_addr_blocks
-                0x000000003c0251c8       0x58 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
-                0x000000003c0251c8                range_read_addr_blocks
+                0x000000003c025188       0x58 esp-idf/efuse/libefuse.a(esp_efuse_utility.c.obj)
+                0x000000003c025188                range_read_addr_blocks
  .rodata.gpio_input_enable.str1.4
-                0x000000003c025220       0x3f esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02525f        0x1 
+                0x000000003c0251e0       0x3f esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c02521f        0x1 
  .rodata.gpio_sleep_output_enable.str1.4
-                0x000000003c025260       0x1b esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02527b        0x1 
+                0x000000003c025220       0x1b esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c02523b        0x1 
  .rodata.gpio_set_intr_type.str1.4
-                0x000000003c02527c       0x1a esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c025296        0x2 
+                0x000000003c02523c       0x1a esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c025256        0x2 
  .rodata.gpio_config.str1.4
-                0x000000003c025298       0xe0 esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c025258       0xe0 esp-idf/driver/libdriver.a(gpio.c.obj)
  .rodata.gpio_isr_handler_add.str1.4
-                0x000000003c025378       0x49 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0253c1        0x3 
+                0x000000003c025338       0x49 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c025381        0x3 
  .rodata.gpio_isr_register.str1.4
-                0x000000003c0253c4        0xe esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c025384        0xe esp-idf/driver/libdriver.a(gpio.c.obj)
                                          0x45 (size before relaxing)
- *fill*         0x000000003c0253d2        0x2 
+ *fill*         0x000000003c025392        0x2 
  .rodata.gpio_install_isr_service.str1.4
-                0x000000003c0253d4       0x23 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0253f7        0x1 
+                0x000000003c025394       0x23 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0253b7        0x1 
  .rodata.__FUNCTION__.20
-                0x000000003c0253f8       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02540a        0x2 
+                0x000000003c0253b8       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0253ca        0x2 
  .rodata.__FUNCTION__.22
-                0x000000003c02540c       0x15 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c025421        0x3 
+                0x000000003c0253cc       0x15 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0253e1        0x3 
  .rodata.__FUNCTION__.23
-                0x000000003c025424       0x19 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02543d        0x3 
+                0x000000003c0253e4       0x19 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0253fd        0x3 
  .rodata.__FUNCTION__.26
-                0x000000003c025440       0x10 esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c025400       0x10 esp-idf/driver/libdriver.a(gpio.c.obj)
  .rodata.__FUNCTION__.27
-                0x000000003c025450        0xf esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02545f        0x1 
+                0x000000003c025410        0xf esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c02541f        0x1 
  .rodata.__FUNCTION__.28
-                0x000000003c025460       0x14 esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c025420       0x14 esp-idf/driver/libdriver.a(gpio.c.obj)
  .rodata.__FUNCTION__.29
-                0x000000003c025474       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c025487        0x1 
+                0x000000003c025434       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c025447        0x1 
  .rodata.__FUNCTION__.30
-                0x000000003c025488       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c02549b        0x1 
+                0x000000003c025448       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c02545b        0x1 
  .rodata.__FUNCTION__.31
-                0x000000003c02549c       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0254ae        0x2 
+                0x000000003c02545c       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c02546e        0x2 
  .rodata.__FUNCTION__.35
-                0x000000003c0254b0       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0254c2        0x2 
+                0x000000003c025470       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c025482        0x2 
  .rodata.__FUNCTION__.36
-                0x000000003c0254c4       0x11 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0254d5        0x3 
+                0x000000003c025484       0x11 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c025495        0x3 
  .rodata.__FUNCTION__.37
-                0x000000003c0254d8       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0254eb        0x1 
+                0x000000003c025498       0x13 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0254ab        0x1 
  .rodata.__FUNCTION__.38
-                0x000000003c0254ec       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c0254fe        0x2 
+                0x000000003c0254ac       0x12 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0254be        0x2 
  .rodata.__FUNCTION__.39
-                0x000000003c025500       0x11 esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c025511        0x3 
+                0x000000003c0254c0       0x11 esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0254d1        0x3 
  .rodata.__FUNCTION__.40
-                0x000000003c025514       0x10 esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c0254d4       0x10 esp-idf/driver/libdriver.a(gpio.c.obj)
  .rodata.__FUNCTION__.41
-                0x000000003c025524        0xf esp-idf/driver/libdriver.a(gpio.c.obj)
- *fill*         0x000000003c025533        0x1 
+                0x000000003c0254e4        0xf esp-idf/driver/libdriver.a(gpio.c.obj)
+ *fill*         0x000000003c0254f3        0x1 
  .rodata.__func__.25
-                0x000000003c025534        0xc esp-idf/driver/libdriver.a(gpio.c.obj)
+                0x000000003c0254f4        0xc esp-idf/driver/libdriver.a(gpio.c.obj)
  .rodata.uart_reenable_intr_mask.str1.4
-                0x000000003c025540       0x37 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c025577        0x1 
+                0x000000003c025500       0x37 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025537        0x1 
  .rodata.uart_set_word_length.str1.4
-                0x000000003c025578       0x2f esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c0255a7        0x1 
+                0x000000003c025538       0x2f esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025567        0x1 
  .rodata.uart_set_stop_bits.str1.4
-                0x000000003c0255a8       0x2f esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c0255d7        0x1 
+                0x000000003c025568       0x2f esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025597        0x1 
  .rodata.uart_set_baudrate.str1.4
-                0x000000003c0255d8       0x30 esp-idf/driver/libdriver.a(uart.c.obj)
+                0x000000003c025598       0x30 esp-idf/driver/libdriver.a(uart.c.obj)
  .rodata.uart_pattern_pop_pos.str1.4
-                0x000000003c025608       0x32 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c02563a        0x2 
+                0x000000003c0255c8       0x32 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c0255fa        0x2 
  .rodata.uart_flush_input.str1.4
-                0x000000003c02563c       0x2e esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c02566a        0x2 
+                0x000000003c0255fc       0x2e esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c02562a        0x2 
  .rodata.__FUNCTION__.0
-                0x000000003c02566c       0x15 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c025681        0x3 
+                0x000000003c02562c       0x15 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025641        0x3 
  .rodata.__FUNCTION__.1
-                0x000000003c025684       0x15 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c025699        0x3 
+                0x000000003c025644       0x15 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025659        0x3 
  .rodata.__FUNCTION__.2
-                0x000000003c02569c       0x13 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c0256af        0x1 
+                0x000000003c02565c       0x13 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c02566f        0x1 
  .rodata.__FUNCTION__.27
-                0x000000003c0256b0       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c0256c2        0x2 
+                0x000000003c025670       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025682        0x2 
  .rodata.__FUNCTION__.3
-                0x000000003c0256c4       0x13 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c0256d7        0x1 
+                0x000000003c025684       0x13 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025697        0x1 
  .rodata.__FUNCTION__.32
-                0x000000003c0256d8       0x18 esp-idf/driver/libdriver.a(uart.c.obj)
+                0x000000003c025698       0x18 esp-idf/driver/libdriver.a(uart.c.obj)
  .rodata.__FUNCTION__.33
-                0x000000003c0256f0       0x1b esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c02570b        0x1 
+                0x000000003c0256b0       0x1b esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c0256cb        0x1 
  .rodata.__FUNCTION__.35
-                0x000000003c02570c       0x11 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c02571d        0x3 
+                0x000000003c0256cc       0x11 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c0256dd        0x3 
  .rodata.__FUNCTION__.4
-                0x000000003c025720       0x10 esp-idf/driver/libdriver.a(uart.c.obj)
+                0x000000003c0256e0       0x10 esp-idf/driver/libdriver.a(uart.c.obj)
  .rodata.__FUNCTION__.5
-                0x000000003c025730       0x10 esp-idf/driver/libdriver.a(uart.c.obj)
+                0x000000003c0256f0       0x10 esp-idf/driver/libdriver.a(uart.c.obj)
  .rodata.__FUNCTION__.6
-                0x000000003c025740       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c025752        0x2 
+                0x000000003c025700       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025712        0x2 
  .rodata.__FUNCTION__.7
-                0x000000003c025754       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
- *fill*         0x000000003c025766        0x2 
+                0x000000003c025714       0x12 esp-idf/driver/libdriver.a(uart.c.obj)
+ *fill*         0x000000003c025726        0x2 
  .rodata.str1.4
-                0x000000003c025768       0x7f esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- *fill*         0x000000003c0257e7        0x1 
+                0x000000003c025728       0x7f esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ *fill*         0x000000003c0257a7        0x1 
  .rodata.__func__.1
-                0x000000003c0257e8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+                0x000000003c0257a8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
  .rodata.str1.4
-                0x000000003c025810      0x11a esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
- *fill*         0x000000003c02592a        0x2 
+                0x000000003c0257d0      0x11a esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+ *fill*         0x000000003c0258ea        0x2 
  .rodata.__func__.0
-                0x000000003c02592c       0x11 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
- *fill*         0x000000003c02593d        0x3 
+                0x000000003c0258ec       0x11 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+ *fill*         0x000000003c0258fd        0x3 
  .rodata.__func__.2
-                0x000000003c025940       0x12 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
- *fill*         0x000000003c025952        0x2 
+                0x000000003c025900       0x12 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+ *fill*         0x000000003c025912        0x2 
  .rodata.__func__.3
-                0x000000003c025954       0x19 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
- *fill*         0x000000003c02596d        0x3 
+                0x000000003c025914       0x19 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+ *fill*         0x000000003c02592d        0x3 
  .rodata.__func__.4
-                0x000000003c025970       0x1c esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+                0x000000003c025930       0x1c esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
  .rodata.__func__.5
-                0x000000003c02598c       0x15 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
- *fill*         0x000000003c0259a1        0x3 
+                0x000000003c02594c       0x15 esp-idf/spi_flash/libspi_flash.a(flash_mmap.c.obj)
+ *fill*         0x000000003c025961        0x3 
  .rodata.str1.4
-                0x000000003c0259a4      0x1f9 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
- *fill*         0x000000003c025b9d        0x3 
+                0x000000003c025964      0x1f9 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
+ *fill*         0x000000003c025b5d        0x3 
  .rodata.esp_flash_read_unique_chip_id.str1.4
-                0x000000003c025ba0       0x92 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
- *fill*         0x000000003c025c32        0x2 
- .rodata.TAG    0x000000003c025c34        0xa esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
- *fill*         0x000000003c025c3e        0x2 
+                0x000000003c025b60       0x92 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
+ *fill*         0x000000003c025bf2        0x2 
+ .rodata.TAG    0x000000003c025bf4        0xa esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
+ *fill*         0x000000003c025bfe        0x2 
  .rodata.io_mode_str
-                0x000000003c025c40       0xb4 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
+                0x000000003c025c00       0xb4 esp-idf/spi_flash/libspi_flash.a(esp_flash_api.c.obj)
  .rodata.esp_flash_init_default_chip.str1.4
-                0x000000003c025cf4       0xfc esp-idf/spi_flash/libspi_flash.a(esp_flash_spi_init.c.obj)
- .rodata.TAG    0x000000003c025df0        0xa esp-idf/spi_flash/libspi_flash.a(esp_flash_spi_init.c.obj)
- *fill*         0x000000003c025dfa        0x2 
+                0x000000003c025cb4       0xfc esp-idf/spi_flash/libspi_flash.a(esp_flash_spi_init.c.obj)
+ .rodata.TAG    0x000000003c025db0        0xa esp-idf/spi_flash/libspi_flash.a(esp_flash_spi_init.c.obj)
+ *fill*         0x000000003c025dba        0x2 
  .rodata.str1.4
-                0x000000003c025dfc       0x47 esp-idf/spi_flash/libspi_flash.a(spi_flash_os_func_app.c.obj)
- *fill*         0x000000003c025e43        0x1 
+                0x000000003c025dbc       0x47 esp-idf/spi_flash/libspi_flash.a(spi_flash_os_func_app.c.obj)
+ *fill*         0x000000003c025e03        0x1 
  .rodata.__func__.0
-                0x000000003c025e44       0x1a esp-idf/spi_flash/libspi_flash.a(spi_flash_os_func_app.c.obj)
- *fill*         0x000000003c025e5e        0x2 
+                0x000000003c025e04       0x1a esp-idf/spi_flash/libspi_flash.a(spi_flash_os_func_app.c.obj)
+ *fill*         0x000000003c025e1e        0x2 
  .rodata.str1.4
-                0x000000003c025e60       0x48 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
+                0x000000003c025e20       0x48 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
  .rodata.esp_crosscore_int_init.str1.4
-                0x000000003c025ea8       0x2f esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
- *fill*         0x000000003c025ed7        0x1 
+                0x000000003c025e68       0x2f esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
+ *fill*         0x000000003c025e97        0x1 
  .rodata.__func__.0
-                0x000000003c025ed8       0x17 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
- *fill*         0x000000003c025eef        0x1 
+                0x000000003c025e98       0x17 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
+ *fill*         0x000000003c025eaf        0x1 
  .rodata.__func__.1
-                0x000000003c025ef0       0x17 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
- *fill*         0x000000003c025f07        0x1 
+                0x000000003c025eb0       0x17 esp-idf/esp_system/libesp_system.a(crosscore_int.c.obj)
+ *fill*         0x000000003c025ec7        0x1 
  .rodata.task_wdt_timeout_handling.str1.4
-                0x000000003c025f08       0xc6 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+                0x000000003c025ec8       0xc6 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
                                          0xcb (size before relaxing)
- *fill*         0x000000003c025fce        0x2 
+ *fill*         0x000000003c025f8e        0x2 
  .rodata.task_wdt_isr.str1.4
-                0x000000003c025fd0      0x107 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0260d7        0x1 
+                0x000000003c025f90      0x107 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c026097        0x1 
  .rodata.add_entry.str1.4
-                0x000000003c0260d8       0xbb esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c026193        0x1 
+                0x000000003c026098       0xbb esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c026153        0x1 
  .rodata.delete_entry.str1.4
-                0x000000003c026194       0x5f esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0261f3        0x1 
+                0x000000003c026154       0x5f esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c0261b3        0x1 
  .rodata.esp_task_wdt_add.str1.4
-                0x000000003c0261f4       0x3b esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c02622f        0x1 
+                0x000000003c0261b4       0x3b esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c0261ef        0x1 
  .rodata.subscribe_idle.str1.4
-                0x000000003c026230       0xa8 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+                0x000000003c0261f0       0xa8 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
  .rodata.esp_task_wdt_init.str1.4
-                0x000000003c0262d8       0xa4 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+                0x000000003c026298       0xa4 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
  .rodata.__FUNCTION__.15
-                0x000000003c02637c       0x12 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c02638e        0x2 
+                0x000000003c02633c       0x12 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c02634e        0x2 
  .rodata.__FUNCTION__.5
-                0x000000003c026390       0x13 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263a3        0x1 
+                0x000000003c026350       0x13 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c026363        0x1 
  .rodata.__FUNCTION__.7
-                0x000000003c0263a4        0xa esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263ae        0x2 
+                0x000000003c026364        0xa esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c02636e        0x2 
  .rodata.__FUNCTION__.8
-                0x000000003c0263b0       0x11 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263c1        0x3 
+                0x000000003c026370       0x11 esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c026381        0x3 
  .rodata.__func__.12
-                0x000000003c0263c4        0xf esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263d3        0x1 
+                0x000000003c026384        0xf esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c026393        0x1 
  .rodata.__func__.13
-                0x000000003c0263d4       0x1a esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263ee        0x2 
+                0x000000003c026394       0x1a esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c0263ae        0x2 
  .rodata.__func__.14
-                0x000000003c0263f0        0xd esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
- *fill*         0x000000003c0263fd        0x3 
+                0x000000003c0263b0        0xd esp-idf/esp_system/libesp_system.a(task_wdt.c.obj)
+ *fill*         0x000000003c0263bd        0x3 
  .rodata.frame_to_panic_info.str1.4
-                0x000000003c026400        0x8 esp-idf/esp_system/libesp_system.a(panic_handler.c.obj)
+                0x000000003c0263c0        0x8 esp-idf/esp_system/libesp_system.a(panic_handler.c.obj)
  .rodata.print_state_for_core.str1.4
-                0x000000003c026408        0x3 esp-idf/esp_system/libesp_system.a(panic_handler.c.obj)
+                0x000000003c0263c8        0x3 esp-idf/esp_system/libesp_system.a(panic_handler.c.obj)
  .rodata.panic_print_basic_backtrace.str1.4
-                0x000000003c026408       0x12 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c0263c8       0x12 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
                                          0x23 (size before relaxing)
- *fill*         0x000000003c02641a        0x2 
+ *fill*         0x000000003c0263da        0x2 
  .rodata.print_memprot_err_details.str1.4
-                0x000000003c02641c       0xc3 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c0263dc       0xc3 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
                                          0xd7 (size before relaxing)
- *fill*         0x000000003c0264df        0x1 
+ *fill*         0x000000003c02649f        0x1 
  .rodata.print_cache_err_details.str1.4
-                0x000000003c0264e0       0x4b esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
- *fill*         0x000000003c02652b        0x1 
+                0x000000003c0264a0       0x4b esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+ *fill*         0x000000003c0264eb        0x1 
  .rodata.panic_print_registers.str1.4
-                0x000000003c02652c       0x23 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
- *fill*         0x000000003c02654f        0x1 
+                0x000000003c0264ec       0x23 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+ *fill*         0x000000003c02650f        0x1 
  .rodata.panic_soc_fill_info.str1.4
-                0x000000003c026550       0x34 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c026510       0x34 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
  .rodata.panic_arch_fill_info.str1.4
-                0x000000003c026584       0x19 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
- *fill*         0x000000003c02659d        0x3 
+                0x000000003c026544       0x19 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+ *fill*         0x000000003c02655d        0x3 
  .rodata.str1.4
-                0x000000003c0265a0      0x449 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
- *fill*         0x000000003c0269e9        0x3 
- .rodata        0x000000003c0269ec       0xdc esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c026560      0x449 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+ *fill*         0x000000003c0269a9        0x3 
+ .rodata        0x000000003c0269ac       0xdc esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
  .rodata.pseudo_reason.1
-                0x000000003c026ac8       0x10 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c026a88       0x10 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
  .rodata.reason.0
-                0x000000003c026ad8       0x40 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
+                0x000000003c026a98       0x40 esp-idf/esp_system/libesp_system.a(panic_arch.c.obj)
  .rodata.gpio_hal_intr_enable_on_core.str1.4
-                0x000000003c026b18       0x66 esp-idf/hal/libhal.a(gpio_hal.c.obj)
- *fill*         0x000000003c026b7e        0x2 
+                0x000000003c026ad8       0x66 esp-idf/hal/libhal.a(gpio_hal.c.obj)
+ *fill*         0x000000003c026b3e        0x2 
  .rodata.__func__.0
-                0x000000003c026b80       0x1c esp-idf/hal/libhal.a(gpio_hal.c.obj)
+                0x000000003c026b40       0x1c esp-idf/hal/libhal.a(gpio_hal.c.obj)
  .rodata.get_flash_clock_divider.str1.4
-                0x000000003c026b9c       0x93 esp-idf/hal/libhal.a(spi_flash_hal.c.obj)
- *fill*         0x000000003c026c2f        0x1 
+                0x000000003c026b5c       0x93 esp-idf/hal/libhal.a(spi_flash_hal.c.obj)
+ *fill*         0x000000003c026bef        0x1 
  .rodata.GPIO_PIN_MUX_REG
-                0x000000003c026c30       0x58 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
-                0x000000003c026c30                GPIO_PIN_MUX_REG
+                0x000000003c026bf0       0x58 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
+                0x000000003c026bf0                GPIO_PIN_MUX_REG
  .rodata.prvReturnItemByteBuf.str1.4
-                0x000000003c026c88       0x7f esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026d07        0x1 
+                0x000000003c026c48       0x7f esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026cc7        0x1 
  .rodata.prvGetFreeSize.str1.4
-                0x000000003c026d08       0x1f esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026d27        0x1 
+                0x000000003c026cc8       0x1f esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026ce7        0x1 
  .rodata.prvReceiveGeneric.str1.4
-                0x000000003c026d28       0x35 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026d5d        0x3 
+                0x000000003c026ce8       0x35 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026d1d        0x3 
  .rodata.xRingbufferSendAcquire.str1.4
-                0x000000003c026d60       0x95 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026df5        0x3 
+                0x000000003c026d20       0x95 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026db5        0x3 
  .rodata.xRingbufferSendComplete.str1.4
-                0x000000003c026df8       0x16 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026e0e        0x2 
+                0x000000003c026db8       0x16 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026dce        0x2 
  .rodata.xRingbufferSend.str1.4
-                0x000000003c026e10       0x28 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+                0x000000003c026dd0       0x28 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
  .rodata.__func__.16
-                0x000000003c026e38       0x12 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026e4a        0x2 
+                0x000000003c026df8       0x12 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026e0a        0x2 
  .rodata.__func__.17
-                0x000000003c026e4c       0x13 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026e5f        0x1 
+                0x000000003c026e0c       0x13 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026e1f        0x1 
  .rodata.__func__.19
-                0x000000003c026e60       0x10 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+                0x000000003c026e20       0x10 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
  .rodata.__func__.21
-                0x000000003c026e70        0xf esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026e7f        0x1 
+                0x000000003c026e30        0xf esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026e3f        0x1 
  .rodata.__func__.9
-                0x000000003c026e80       0x16 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
- *fill*         0x000000003c026e96        0x2 
+                0x000000003c026e40       0x16 esp-idf/esp_ringbuf/libesp_ringbuf.a(ringbuf.c.obj)
+ *fill*         0x000000003c026e56        0x2 
  .srodata.g_spi_lock_main_flash_dev
-                0x000000003c026e98        0x4 esp-idf/driver/libdriver.a(spi_bus_lock.c.obj)
-                0x000000003c026e98                g_spi_lock_main_flash_dev
+                0x000000003c026e58        0x4 esp-idf/driver/libdriver.a(spi_bus_lock.c.obj)
+                0x000000003c026e58                g_spi_lock_main_flash_dev
  .rodata.esp_ota_get_running_partition.str1.4
-                0x000000003c026e9c       0x5f esp-idf/app_update/libapp_update.a(esp_ota_ops.c.obj)
- *fill*         0x000000003c026efb        0x1 
+                0x000000003c026e5c       0x5f esp-idf/app_update/libapp_update.a(esp_ota_ops.c.obj)
+ *fill*         0x000000003c026ebb        0x1 
  .rodata.__func__.1
-                0x000000003c026efc       0x1e esp-idf/app_update/libapp_update.a(esp_ota_ops.c.obj)
- *fill*         0x000000003c026f1a        0x2 
+                0x000000003c026ebc       0x1e esp-idf/app_update/libapp_update.a(esp_ota_ops.c.obj)
+ *fill*         0x000000003c026eda        0x2 
  .rodata.load_partitions.str1.4
-                0x000000003c026f1c       0x79 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c026f95        0x3 
+                0x000000003c026edc       0x79 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026f55        0x3 
  .rodata.ensure_partitions_loaded.str1.4
-                0x000000003c026f98       0x36 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c026fce        0x2 
+                0x000000003c026f58       0x36 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026f8e        0x2 
  .rodata.esp_partition_next.str1.4
-                0x000000003c026fd0       0x2f esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c026fff        0x1 
+                0x000000003c026f90       0x2f esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026fbf        0x1 
  .rodata.esp_partition_get.str1.4
-                0x000000003c027000       0x11 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c027011        0x3 
+                0x000000003c026fc0       0x11 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026fd1        0x3 
  .rodata.__func__.2
-                0x000000003c027014       0x12 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c027026        0x2 
+                0x000000003c026fd4       0x12 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026fe6        0x2 
  .rodata.__func__.3
-                0x000000003c027028       0x13 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
- *fill*         0x000000003c02703b        0x5 
- .srodata.cst8  0x000000003c027040        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libm.a(lib_a-s_ceil.o)
- .srodata.cst8  0x000000003c027048        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libm.a(lib_a-s_floor.o)
- .rodata        0x000000003c027048       0x60 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-findfp.o)
-                0x000000003c027048                __sf_fake_stderr
-                0x000000003c027068                __sf_fake_stdout
-                0x000000003c027088                __sf_fake_stdin
- .rodata        0x000000003c0270a8      0x23c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
+                0x000000003c026fe8       0x13 esp-idf/esp_partition/libesp_partition.a(partition.c.obj)
+ *fill*         0x000000003c026ffb        0x5 
+ .srodata.cst8  0x000000003c027000        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libm.a(lib_a-s_ceil.o)
+ .srodata.cst8  0x000000003c027008        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libm.a(lib_a-s_floor.o)
+ .rodata        0x000000003c027008       0x60 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-findfp.o)
+                0x000000003c027008                __sf_fake_stderr
+                0x000000003c027028                __sf_fake_stdout
+                0x000000003c027048                __sf_fake_stdin
+ .rodata        0x000000003c027068      0x23c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
  .rodata.str1.4
-                0x000000003c0272e4       0x35 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
+                0x000000003c0272a4       0x35 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
                                          0x3a (size before relaxing)
- *fill*         0x000000003c027319        0x7 
- .srodata.cst8  0x000000003c027320       0x20 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
+ *fill*         0x000000003c0272d9        0x7 
+ .srodata.cst8  0x000000003c0272e0       0x20 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfprintf.o)
  .rodata.str1.4
-                0x000000003c027340       0xb9 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-dtoa.o)
+                0x000000003c027300       0xb9 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-dtoa.o)
                                          0xbd (size before relaxing)
- *fill*         0x000000003c0273f9        0x7 
- .srodata.cst8  0x000000003c027400       0x40 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-dtoa.o)
+ *fill*         0x000000003c0273b9        0x7 
+ .srodata.cst8  0x000000003c0273c0       0x40 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-dtoa.o)
                                          0x48 (size before relaxing)
  .rodata.str1.4
-                0x000000003c027440       0x81 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
+                0x000000003c027400       0x81 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
                                          0xad (size before relaxing)
- .srodata.cst8  0x000000003c0274c1       0x10 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
- *fill*         0x000000003c0274c1        0x7 
- .rodata        0x000000003c0274c8      0x128 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
-                0x000000003c0274d8                __mprec_tens
-                0x000000003c0275a0                __mprec_tinytens
-                0x000000003c0275c8                __mprec_bigtens
- .srodata.cst8  0x000000003c0275f0        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-s_frexp.o)
- .rodata        0x000000003c0275f8      0x414 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-svfiprintf.o)
-                0x000000003c027814                __chclass
-                0x000000003c027914                __state_table
-                0x000000003c027980                __action_table
+ .srodata.cst8  0x000000003c027481       0x10 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
+ *fill*         0x000000003c027481        0x7 
+ .rodata        0x000000003c027488      0x128 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-mprec.o)
+                0x000000003c027498                __mprec_tens
+                0x000000003c027560                __mprec_tinytens
+                0x000000003c027588                __mprec_bigtens
+ .srodata.cst8  0x000000003c0275b0        0x8 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-s_frexp.o)
+ .rodata        0x000000003c0275b8      0x414 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-svfiprintf.o)
+                0x000000003c0277d4                __chclass
+                0x000000003c0278d4                __state_table
+                0x000000003c027940                __action_table
  .rodata.str1.4
-                0x000000003c027a0c       0x25 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-svfiprintf.o)
- .rodata        0x000000003c027a0c      0x23c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfiprintf.o)
+                0x000000003c0279cc       0x25 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-svfiprintf.o)
+ .rodata        0x000000003c0279cc      0x23c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfiprintf.o)
  .rodata.str1.4
-                0x000000003c027c48       0x25 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfiprintf.o)
- .rodata        0x000000003c027c48      0x101 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-ctype_.o)
-                0x000000003c027c48                _ctype_
- *fill*         0x000000003c027d49        0x3 
+                0x000000003c027c08       0x25 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-vfiprintf.o)
+ .rodata        0x000000003c027c08      0x101 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-ctype_.o)
+                0x000000003c027c08                _ctype_
+ *fill*         0x000000003c027d09        0x3 
  .rodata.str1.4
-                0x000000003c027d4c        0xe /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-locale.o)
+                0x000000003c027d0c        0xe /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-locale.o)
                                          0x12 (size before relaxing)
- *fill*         0x000000003c027d5a        0x2 
- .rodata        0x000000003c027d5c      0x16c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-locale.o)
-                0x000000003c027d5c                __default_global_locale
+ *fill*         0x000000003c027d1a        0x2 
+ .rodata        0x000000003c027d1c      0x16c /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/../../../../riscv32-esp-elf/lib/rv32imc/ilp32/no-rtti/libc.a(lib_a-locale.o)
+                0x000000003c027d1c                __default_global_locale
  *(.rodata_wlog_error .rodata_wlog_error.*)
  *(.rodata_wlog_info .rodata_wlog_info.*)
  *(.rodata_wlog_warning .rodata_wlog_warning.*)
  *(.irom1.text)
  *(.gnu.linkonce.r.*)
  *(.rodata1)
-                0x000000003c027ec8                __XT_EXCEPTION_TABLE_ = ABSOLUTE (.)
+                0x000000003c027e88                __XT_EXCEPTION_TABLE_ = ABSOLUTE (.)
  *(.xt_except_table)
  *(.gcc_except_table .gcc_except_table.*)
  *(.gnu.linkonce.e.*)
  *(.gnu.version_r)
-                0x000000003c027ecc                . = ((. + 0x7) & 0xfffffffffffffffc)
- *fill*         0x000000003c027ec8        0x4 
-                0x000000003c027ecc                __init_priority_array_start = ABSOLUTE (.)
+                0x000000003c027e8c                . = ((. + 0x7) & 0xfffffffffffffffc)
+ *fill*         0x000000003c027e88        0x4 
+                0x000000003c027e8c                __init_priority_array_start = ABSOLUTE (.)
  *(EXCLUDE_FILE(*crtbegin.* *crtend.*) .init_array.*)
-                0x000000003c027ecc                __init_priority_array_end = ABSOLUTE (.)
-                0x000000003c027ecc                __init_array_start = ABSOLUTE (.)
+                0x000000003c027e8c                __init_priority_array_end = ABSOLUTE (.)
+                0x000000003c027e8c                __init_array_start = ABSOLUTE (.)
  *(EXCLUDE_FILE(*crtbegin.* *crtend.*) .init_array)
- .init_array    0x000000003c027ecc        0x4 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .init_array    0x000000003c027ed0        0x4 esp-idf/esp_system/libesp_system.a(reset_reason.c.obj)
-                0x000000003c027ed4                __init_array_end = ABSOLUTE (.)
+ .init_array    0x000000003c027e8c        0x4 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .init_array    0x000000003c027e90        0x4 esp-idf/esp_system/libesp_system.a(reset_reason.c.obj)
+                0x000000003c027e94                __init_array_end = ABSOLUTE (.)
  *crtbegin.*(.dtors)
  *(EXCLUDE_FILE(*crtend.*) .dtors)
  *(SORT_BY_NAME(.dtors.*))
  *(.dtors)
-                0x000000003c027ed4                __XT_EXCEPTION_DESCS_ = ABSOLUTE (.)
+                0x000000003c027e94                __XT_EXCEPTION_DESCS_ = ABSOLUTE (.)
  *(.xt_except_desc)
  *(.gnu.linkonce.h.*)
-                0x000000003c027ed4                __XT_EXCEPTION_DESCS_END__ = ABSOLUTE (.)
+                0x000000003c027e94                __XT_EXCEPTION_DESCS_END__ = ABSOLUTE (.)
  *(.xt_except_desc_end)
  *(.dynamic)
  *(.gnu.version_d)
-                0x000000003c027ed4                soc_reserved_memory_region_start = ABSOLUTE (.)
+                0x000000003c027e94                soc_reserved_memory_region_start = ABSOLUTE (.)
  *(.reserved_memory_address)
  .reserved_memory_address
-                0x000000003c027ed4       0x18 esp-idf/heap/libheap.a(memory_layout.c.obj)
-                0x000000003c027eec                soc_reserved_memory_region_end = ABSOLUTE (.)
-                0x000000003c027eec                _esp_system_init_fn_array_start = ABSOLUTE (.)
+                0x000000003c027e94       0x18 esp-idf/heap/libheap.a(memory_layout.c.obj)
+                0x000000003c027eac                soc_reserved_memory_region_end = ABSOLUTE (.)
+                0x000000003c027eac                _esp_system_init_fn_array_start = ABSOLUTE (.)
  *(SORT_BY_INIT_PRIORITY(.esp_system_init_fn.*))
  .esp_system_init_fn.100
-                0x000000003c027eec        0x8 esp-idf/esp_timer/libesp_timer.a(esp_timer.c.obj)
+                0x000000003c027eac        0x8 esp-idf/esp_timer/libesp_timer.a(esp_timer.c.obj)
  .esp_system_init_fn.200
-                0x000000003c027ef4        0x8 esp-idf/esp_system/libesp_system.a(startup.c.obj)
-                0x000000003c027efc                _esp_system_init_fn_array_end = ABSOLUTE (.)
-                0x000000003c027efc                _rodata_end = ABSOLUTE (.)
-                0x000000003c027efc                _lit4_start = ABSOLUTE (.)
+                0x000000003c027eb4        0x8 esp-idf/esp_system/libesp_system.a(startup.c.obj)
+                0x000000003c027ebc                _esp_system_init_fn_array_end = ABSOLUTE (.)
+                0x000000003c027ebc                _rodata_end = ABSOLUTE (.)
+                0x000000003c027ebc                _lit4_start = ABSOLUTE (.)
  *(*.lit4)
  *(.lit4.*)
  *(.gnu.linkonce.lit4.*)
-                0x000000003c027efc                _lit4_end = ABSOLUTE (.)
-                0x000000003c027efc                . = ALIGN (0x4)
-                0x000000003c027efc                _thread_local_start = ABSOLUTE (.)
+                0x000000003c027ebc                _lit4_end = ABSOLUTE (.)
+                0x000000003c027ebc                . = ALIGN (0x4)
+                0x000000003c027ebc                _thread_local_start = ABSOLUTE (.)
  *(.tdata)
  *(.tdata.*)
  *(.tbss)
  *(.tbss.*)
-                0x000000003c027efc                _thread_local_end = ABSOLUTE (.)
-                0x000000003c027efc                _rodata_reserved_end = ABSOLUTE (.)
-                0x000000003c027f00                . = ALIGN (ALIGNOF (.eh_frame))
- *fill*         0x000000003c027efc        0x4 
+                0x000000003c027ebc                _thread_local_end = ABSOLUTE (.)
+                0x000000003c027ebc                _rodata_reserved_end = ABSOLUTE (.)
+                0x000000003c027ec0                . = ALIGN (ALIGNOF (.eh_frame))
+ *fill*         0x000000003c027ebc        0x4 
 
-.eh_frame       0x000000003c027f00        0x0
-                0x000000003c027f00                __eh_frame = ABSOLUTE (.)
+.eh_frame       0x000000003c027ec0        0x0
+                0x000000003c027ec0                __eh_frame = ABSOLUTE (.)
  *(.eh_frame)
- .eh_frame      0x000000003c027f00        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_divdi3.o)
+ .eh_frame      0x000000003c027ec0        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_divdi3.o)
                                          0x28 (size before relaxing)
- .eh_frame      0x000000003c027f00        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_moddi3.o)
+ .eh_frame      0x000000003c027ec0        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_moddi3.o)
                                          0x28 (size before relaxing)
- .eh_frame      0x000000003c027f00        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_udivdi3.o)
+ .eh_frame      0x000000003c027ec0        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_udivdi3.o)
                                          0x28 (size before relaxing)
- .eh_frame      0x000000003c027f00        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_umoddi3.o)
+ .eh_frame      0x000000003c027ec0        0x0 /Users/norman/.espressif/tools/riscv32-esp-elf/esp-2022r1-11.2.0/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/11.2.0/rv32imc/ilp32/no-rtti/libgcc.a(_umoddi3.o)
                                          0x28 (size before relaxing)
-                0x000000003c027f00                __eh_frame_end = ABSOLUTE (.)
-                0x000000003c027f00                . = ALIGN (ALIGNOF (.eh_frame_hdr))
+                0x000000003c027ec0                __eh_frame_end = ABSOLUTE (.)
+                0x000000003c027ec0                . = ALIGN (ALIGNOF (.eh_frame_hdr))
 
-.rela.dyn       0x000000003c027f00        0x0
+.rela.dyn       0x000000003c027ec0        0x0
  .rela.text.core_intr_matrix_clear
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.0  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.0  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.select_rtc_slow_clk
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_clk_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_perip_clk_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_cache_err_int_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.2  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.2  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.do_global_ctors
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.do_system_init_fn
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.start_cpu0_default
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.srodata.g_startup_fn
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_reset_reason_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_apb_backup_dma_lock_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.panic_print_char_usb_serial_jtag
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_panic_handler_reconfigure_wdts
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_panic_handler
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.sdata.rtc_wdt_ctx
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.sdata.s_panic_uart
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.1  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.1  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.efuse_hal_set_timing
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.efuse_hal_read
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.wdt_hal_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.wdt_hal_config_stage
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.brownout_hal_config
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.brownout_hal_intr_enable
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_log_early_timestamp
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.heap_caps_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.assert_valid_block
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.tlsf_free
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.tlsf_realloc
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.s_get_num_reserved_regions
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.s_prepare_reserved_regions
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.reserved_memory_address
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.3  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.6  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.7  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.3  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.6  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.7  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_intr_enable_source
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.4  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.4  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_intr_disable_source
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.5  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.5  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_intr_alloc_intrstatus
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.8  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.iram1.9  0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.8  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.iram1.9  0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_set_bbpll_always_on
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_8m_enable
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_slow_src_set
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_fast_src_set
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_xtal_freq_get
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_cpu_freq_get_config
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_cpu_freq_to_xtal
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_cpu_freq_to_pll_mhz
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_cpu_freq_to_8m
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.get_dig_dbias_by_efuse
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.calibrate_ocode
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.get_rtc_dbias_by_efuse
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.rtc_clk_cal_internal
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_memprot_iram0_get_def_split_addr
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_memprot_dram0_get_def_split_addr
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_memprot_rtcfast_get_min_split_addr
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_mprot_set_intr_matrix
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.pxPortInitialiseStack
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.xPortStartScheduler
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.vTaskSwitchContext
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.vTaskStartScheduler
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_newlib_locks_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_newlib_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_timer_impl_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.usb_serial_jtag_rx_char
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.usb_serial_jtag_tx_char
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.usb_serial_jtag_fsync
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.usb_serial_jtag_write
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.uart_fsync
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.data.s_context
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_efuse_utility_process
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_efuse_utility_check_errors
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.gpio_output_enable
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.sdata._gpio_hal
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.data.uart_context
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.iram1.12
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.bootloader_flash_update_id
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_needs_reset_check
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.iram1.11
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_cache2phys
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_flash_init_default_chip
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.iram1.10
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_chip_generic_suspend_cmd_conf
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_chip_generic_read_unique_id
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.memspi_host_read_id_hs
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.memspi_host_flush_cache
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_error_check_failed_print
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_int_wdt_cpu_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.task_wdt_timeout_handling
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.task_wdt_isr
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.add_entry
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.esp_task_wdt_reset
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.sdata.wdt0_context
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.gpio_hal_intr_enable_on_core
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_supports_direct_write
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_supports_direct_read
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_setup_read_suspend
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_setup_auto_suspend_mode
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_setup_auto_resume_mode
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_disable_auto_suspend_mode
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.spi_flash_hal_disable_auto_resume_mode
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.systimer_hal_init
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
  .rela.text.load_partitions
-                0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
- .rela.text     0x000000003c027f00        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+                0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
+ .rela.text     0x000000003c027ec0        0x0 esp-idf/esp_app_format/libesp_app_format.a(esp_app_desc.c.obj)
 
-.eh_frame_hdr   0x000000003c027f00        0x0
-                0x000000003c027f00                __eh_frame_hdr = ABSOLUTE (.)
+.eh_frame_hdr   0x000000003c027ec0        0x0
+                0x000000003c027ec0                __eh_frame_hdr = ABSOLUTE (.)
  *(.eh_frame_hdr)
-                0x000000003c027f00                __eh_frame_hdr_end = ABSOLUTE (.)
+                0x000000003c027ec0                __eh_frame_hdr_end = ABSOLUTE (.)
 
 .flash.rodata_noload
-                0x000000003c027f00        0x0
-                0x000000003c027f00                . = ALIGN (0x4)
+                0x000000003c027ec0        0x0
+                0x000000003c027ec0                . = ALIGN (0x4)
  *(.rodata_wlog_debug .rodata_wlog_debug.*)
  *(.rodata_wlog_verbose .rodata_wlog_verbose.*)
 
